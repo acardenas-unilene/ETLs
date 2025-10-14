@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="10/14/2025 5:08:06 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="LTTIC247"
+  DTS:CreatorName="UNILENELAB\acardenas"
+  DTS:DTSID="{223A094C-3CFA-4E13-8F27-AABB56DACCD9}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.2"
+  DTS:LocaleID="10250"
+  DTS:ObjectName="Package"
+  DTS:PackageType="5"
+  DTS:VersionGUID="{69C0EE5E-290D-4BC6-AC31-6285BAA5DE52}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:Variables />
+  <DTS:Executables />
+</DTS:Executable>
